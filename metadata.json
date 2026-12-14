@@ -1,0 +1,6 @@
+{
+  "name": "React CSS 3D Cube",
+  "description": "A fully interactive, sound-enabled 3D Rubik's cube simulator built with React, TypeScript, and CSS 3D transforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
